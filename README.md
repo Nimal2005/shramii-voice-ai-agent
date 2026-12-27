@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SHRAMII — AI-Powered Voice Agent & Intelligent Repair Scheduling Platform
 
 ## Overview
@@ -41,3 +42,7 @@ cd frontend && npm install && npm run dev
 # 4. Run 8 Mandatory Tests
 cd backend && pytest -v
 ```
+=======
+# shramii-voice-ai-agent
+LangGraph + FastAPI + 3D React multi-agent voice AI &amp; scheduling platform for home appliance repairs—bilingual (EN/HI) extraction, RAG escalation, conflict-safe technician booking, and 8/8 verified test cases.
+>>>>>>> 4d695c00b341ad10af5e8ad774d38de712b6d32c
