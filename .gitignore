@@ -12,3 +12,5 @@ build/
 .DS_Store
 
 backend/.venv/
+
+backend/.venv/
